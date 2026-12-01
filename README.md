@@ -4,7 +4,9 @@
 ## Business Intelligence & Sales Analytics
 
 An interactive sales dashboard built using Python, Streamlit, Pandas, and Plotly to analyze business performance and support data-driven decisions.
+## Dashboard Preview
 
+![SmartMart Dashboard](dashboard.png)
 ## Project Features
 
 - Interactive dashboard with filters.
