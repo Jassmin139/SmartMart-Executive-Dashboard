@@ -1,5 +1,3 @@
-
-
 from pathlib import Path
 from datetime import timedelta
 from html import escape
@@ -185,6 +183,7 @@ def load_data():
 
             data[col] = pd.to_datetime(
                 data[col],
+                dayfirst=True,
                 errors="coerce"
             )
 
